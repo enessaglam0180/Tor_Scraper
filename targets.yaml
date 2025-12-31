@@ -1,0 +1,8 @@
+# Her satır bir hedef. YAML listesi veya düz satırlar desteklenir.
+# .onion adreslerinde şema yoksa otomatik olarak http:// eklenecektir.
+# Örnekler (değiştirin):
+- http://exampleonionaddressaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.onion
+- http://anotherexampleonionbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.onion
+- somesitecccccccccccccccccccccccccccccccccccccccccccccccccccccccc.onion
+# Aşağıdaki normal siteler yalnızca test amaçlıdır
+- https://check.torproject.org/
